@@ -1,0 +1,175 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-image: url(./back.png);
+    
+}
+main{
+    height: 100%;
+    width: 100%;
+    
+}
+
+.show{
+    height: 75%;
+    width: 100%;
+    border-bottom-right-radius: 100% 30%; border-bottom-left-radius:100% 30%;
+    position: relative;
+    overflow: hidden;
+}
+
+.background{
+    height: 120%;
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+    overflow: hidden;
+    filter: blur(2px);
+}
+
+
+nav{
+    width: 100%;
+    height: 7%;
+    display: flex;
+    justify-content: space-around;
+    padding: 0% 15%;
+        position: absolute;
+        z-index: 2;
+
+}
+
+.log img{
+  
+    height: 30px;
+    width: 90px;
+    overflow: hidden;
+    margin-top: 9px;
+
+}
+nav .bar{
+    display: flex;
+    gap: 20px;
+
+}
+
+.bar h2:nth-child(1){
+    padding: 20px 4px 0px 4px;
+    background-color: transparent;
+    background-image: linear-gradient(rgb(229, 145, 9,.3),transparent);
+    
+    
+}
+
+.bar i:nth-of-type(1){
+    color: rgb(233, 176, 84);
+    position: absolute;
+    top: 75%;
+    left: 60.5%;
+    font-size: 10px;
+}
+
+
+.bar i:nth-of-type(2){
+    color: rgb(233, 176, 84);
+    position: absolute;
+    top: 75%;
+    left: 55.4%;
+    font-size: 10px;
+}
+
+
+nav h2{
+    font-size: 8px;
+    color: aliceblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    align-self: self-end;
+
+}
+
+nav .handle{
+    display: flex;
+    gap: 10px;
+}
+.handle i{
+    font-size: 15px;
+    color: #2c2630;
+    background-color: aliceblue;
+    border-radius: 4px;
+    padding: 1px 1px;
+     align-self: self-end;
+}
+
+.show .monkey{
+position: absolute;
+z-index: 4;
+height: 90%;
+margin: 8% 17% 20% 25%;
+}
+
+
+.show .text{
+    height: 60%;
+position: absolute;
+z-index: 3;
+margin: 5% 27%;
+}
+
+.show button{
+    height: 50px;
+    width: 190px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    background-image: url(./bBack.png);
+    position: absolute;
+    top: 60%;
+    left: 43%;
+    background-size: cover;
+    z-index: 9;
+    border-radius: 6px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 2px;
+}
+
+.low{
+    width: 100%;
+    height: 25%;
+    padding: 0% 20%;
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+   margin: 25px 0px;
+}
+
+.vision{
+    height: 40px;
+    width: 120px;
+}
+
+.line{
+    height: 150px;
+    width: 750px;
+}
+
+.para{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 80%;
+}
+
+.para p{
+   
+    font-size: 10px;
+    color: rgb(151, 151, 151);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
